@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.pyc
+
+# Windows
+Thumbs.db
+
+# Executaveis gerados (nao publicar)
+*.exe
